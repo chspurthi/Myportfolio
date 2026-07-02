@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>spurthi— portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of a full-stack developer — projects, skills, and contact."
+    />
+    <link rel="preconne ct" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="grain"></div>
+
+    <header class="nav">
+      <a href="#top" class="nav__mark">Spurthi</a>
+      <nav class="nav__links">
+        <a href="#work">work</a>
+        <a href="#skills">skills</a>
+        <a href="#about">about</a>
+        <a href="#contact">contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <!-- HERO: spec-card signature element -->
+      <section class="hero">
+        <div class="hero__intro">
+          <h1>
+            Hi, I'm <span class="accent">Spurthi.</span><br />full-stack
+            developer.
+          </h1>
+          <div class="hero__cta">
+            <a href="#work" class="btn btn--primary">View projects</a>
+            <a href="#contact" class="btn btn--ghost">Get in touch</a>
+          </div>
+        </div>
+
+        <div class="spec-card" aria-label="developer spec sheet">
+          <div class="spec-card__bar">
+            <span class="dot"></span><span class="dot"></span
+            ><span class="dot"></span>
+            <span class="spec-card__title">whoami.json</span>
+          </div>
+          <div class="spec-card__body">
+            <div class="spec-row">
+              <span class="key">ROLE</span
+              ><span class="val">Full-Stack Developer</span>
+            </div>
+            <div class="spec-row">
+              <span class="key">FRONTEND</span
+              ><span class="val">HTML · CSS · JS · React</span>
+            </div>
+            <div class="spec-row">
+              <span class="key">BACKEND</span
+              ><span class="val">Node.js · Express</span>
+            </div>
+            <div class="spec-row">
+              <span class="key">DATABASE</span
+              ><span class="val">MongoDB · PostgreSQL</span>
+            </div>
+            <div class="spec-row">
+              <span class="key">DEPLOY</span
+              ><span class="val">Vercel · Netlify · Render</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about" class="section section--narrow">
+        <h2 class="section__title">About</h2>
+        <p class="about__text">
+          Hi, I'm Spurthi, an Electronics and Communication Engineering student with a strong passion for software development and technology. I enjoy building practical applications, exploring new programming languages, and continuously improving my problem-solving skills. My interests include Java, Python, web development, and creating innovative projects that solve real-world problems. I am always eager to learn, take on new challenges, and grow as a developer while contributing to meaningful and impactful projects.
+        </p>
+      </section>
+
+      <!-- PROJECTS -->
+      <section id="work" class="section">
+        <h2 class="section__title">Projects</h2>
+        <div id="projects-grid" class="grid">
+          <article class="card">
+            <div class="card__top">
+              <h3>Image Forgery Detection using MD5</h3>
+            </div>
+            <p>Web-based image integrity verification using MD5 hashing.</p>
+            <div class="card__meta">
+              <span class="chip">Python</span>
+              <span class="chip">Flask</span>
+              <span class="chip">MD5</span>
+              <span class="chip">Digital Forensics</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__top">
+              <h3>IoT-Based Night Surveillance Robot</h3>
+            </div>
+            <p>
+              Autonomous patrol robot with night vision and motion-triggered
+              alerts.
+            </p>
+            <div class="card__meta">
+              <span class="chip">ESP8266</span>
+              <span class="chip">PIR Sensor</span>
+              <span class="chip">Ultrasonic Sensor</span>
+              <span class="chip">IoT</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__top">
+              <h3>
+                AI-Based Smart Traffic Monitoring & Automatic Challan System
+              </h3>
+            </div>
+            <p>
+              Real-time traffic violation detection with automated e-challan and
+              accident alerts.
+            </p>
+            <div class="card__meta">
+              <span class="chip">Python</span>
+              <span class="chip">YOLO</span>
+              <span class="chip">OpenCV</span>
+              <span class="chip">Computer Vision</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__top">
+              <h3>Smart Attendance System</h3>
+            </div>
+            <p>
+              Real-time facial recognition for automated attendance tracking.
+            </p>
+            <div class="card__meta">
+              <span class="chip">Java</span>
+              <span class="chip">OpenCV</span>
+              <span class="chip">Facial Recognition</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section id="skills" class="section">
+        <h2 class="section__title">Skills</h2>
+        <div id="skills-groups" class="skills-groups">
+          <div class="skill-group">
+            <h3>Programming Languages</h3>
+            <div class="skill-row">
+              <span>Java</span>
+            </div>
+            <div class="skill-row">
+              <span>Python</span>
+            </div>
+            <div class="skill-row">
+              <span>C</span>
+            </div>
+            <div class="skill-row">
+              <span>MySQL</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3>Web Technologies</h3>
+            <div class="skill-row">
+              <span>HTML</span>
+            </div>
+            <div class="skill-row">
+              <span>CSS</span>
+            </div>
+            <div class="skill-row">
+              <span>JavaScript</span>
+            </div>
+            <div class="skill-row">
+              <span>Bootstrap</span>
+            </div>
+            <div class="skill-row">
+              <span>Flask</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3>Computer Vision & AI</h3>
+            <div class="skill-row">
+              <span>OpenCV</span>
+            </div>
+            <div class="skill-row">
+              <span>YOLO</span>
+            </div>
+            <div class="skill-row">
+              <span>Facial Recognition</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3>IoT & Hardware</h3>
+            <div class="skill-row">
+              <span>ESP8266</span>
+            </div>
+            <div class="skill-row">
+              <span>PIR Sensor</span>
+            </div>
+            <div class="skill-row">
+              <span>Ultrasonic Sensor</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3>Security & Forensics</h3>
+            <div class="skill-row">
+              <span>MD5 Hashing</span>
+            </div>
+            <div class="skill-row">
+              <span>Digital Forensics</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="section section--narrow">
+        <h2 class="section__title">Contact</h2>
+        <form id="contact-form" class="contact-form" novalidate>
+          <label>
+            Name
+            <input type="text" name="name" required maxlength="100" />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" required maxlength="150" />
+          </label>
+          <label>
+            Message
+            <textarea
+              name="message"
+              rows="5"
+              required
+              maxlength="5000"
+            ></textarea>
+          </label>
+          <button type="submit" class="btn btn--primary">Send message</button>
+          <p
+            id="contact-status"
+            class="status-msg"
+            role="status"
+            aria-live="polite"
+          ></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>
+        Built with Node.js, Express, MongoDB &amp; vanilla JS. ©
+        <span id="year"></span> Your Name.
+      </p>
+    </footer>
+
+    <script src="js/config.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
